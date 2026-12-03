@@ -2702,7 +2702,7 @@ dependencies = [
 
 [[package]]
 name = "holochain_http_gateway"
-version = "0.4.1"
+version = "0.4.2"
 dependencies = [
  "anyhow",
  "assert2",
